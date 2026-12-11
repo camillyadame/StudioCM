@@ -76,7 +76,7 @@ export type Service = {
 export const STUDIO = {
   name: 'StudioCM',
   address: {
-    street: 'Rua Juca Pita, 15-71',
+    street: 'Rua Fernando Costa, 261',
     city: 'Presidente Epitácio - SP',
   },
 }
